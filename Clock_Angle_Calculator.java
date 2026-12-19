@@ -11,7 +11,7 @@ time, 3:30.
 
 import java.util.*;
 
-public class Ques4{
+public class Clock_Angle_Calculator{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         
