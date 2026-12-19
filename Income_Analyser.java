@@ -10,7 +10,7 @@ Take-Home.
  */
 
 import java.util.*;
-public class Ques1 {
+public class Income_Analyser {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
