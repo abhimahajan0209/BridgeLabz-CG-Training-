@@ -13,7 +13,7 @@ credit score of 780, annual income of Rs 9,00,000, and debt ratio of
 
 import java.util.*;
 
-public class Ques5{
+public class Loan_Approval_Screener{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int score = sc.nextInt();
