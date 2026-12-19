@@ -10,7 +10,7 @@ display the result in DD-MM-YYYY format.
 
 import java.util.*;
 
-public class Ques3 {
+public class Date_Calculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
