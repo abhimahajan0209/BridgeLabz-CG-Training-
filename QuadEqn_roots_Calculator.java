@@ -31,12 +31,16 @@ public class QuadEqn_roots_Calculator {
                 double r2 = (-b - Math.sqrt(D)) / (2 * a);
 
                 System.out.println("Nature: Two Real Roots");
-                System.out.println("Root 1: " + r1 + " , Root 2: " + r2);
+                System.out.printf("Root 1: %.2f | Root 2: %.2f%n", r1, r2);
 
             }else if(D == 0){
                 double r = -b / (2 * a);
 
+                System.out.println("Nature: Two Equal Real Roots");
+                System.out.printf("Root: %.2f%n", r);
 
+            }else{
+                System.out.println("Nature: Complex(No Real Roots)");
             }
         }
     }
