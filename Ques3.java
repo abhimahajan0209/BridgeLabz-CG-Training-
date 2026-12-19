@@ -28,7 +28,6 @@ public class Ques3 {
             else
                 days = 28;
         }
-
         if (day < days)
             day++;
         else {
