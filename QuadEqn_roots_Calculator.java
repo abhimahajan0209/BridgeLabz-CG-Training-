@@ -11,7 +11,7 @@ b = -5, and c = 6.
 
 import java.util.*;
 
-public class Ques6 {
+public class QuadEqn_roots_Calculator {
     public static void main(String[] args){
 
         Scanner sc = new Scanner(System.in);
