@@ -13,7 +13,7 @@ and final priority total.
 */
 
 import java.util.*;
-public class Ques2 {
+public class Cargo_Tariff_Calculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
