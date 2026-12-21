@@ -1,3 +1,4 @@
+package Lecture1;
 /*At Summit Advisory, tax consultant Priya prepares quick annual tax estimates 
 for salaried clients. Under a four-band progressive tax schedule, income up to 
 Rs 3,00,000 is tax-free (0%), income between Rs 3,00,001 and Rs 7,00,000 is taxed

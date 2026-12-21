@@ -1,3 +1,4 @@
+package Lecture2;
 /*
 At ApexCredit Bank, credit officers evaluate loan applicants using 
 three factors: credit score (0–900), annual income, and monthly debt-

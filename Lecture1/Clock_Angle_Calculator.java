@@ -1,3 +1,4 @@
+package Lecture1;
 /*
 At Heritage Clockmakers, calculate the smaller angle (0–180 degrees) 
 between the hour and minute hands of an analog clock for a given hour

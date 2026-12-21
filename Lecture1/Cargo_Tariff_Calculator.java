@@ -1,3 +1,4 @@
+package Lecture1;
 /*
 At Continental Haulage, dispatchers calculate freight charges based 
 on the destination zone ('N' = North Rs 12/kg, 'S' = South Rs 15/kg, 

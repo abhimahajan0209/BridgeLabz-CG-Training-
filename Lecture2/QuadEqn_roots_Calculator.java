@@ -1,3 +1,4 @@
+package Lecture2;
 /*
 Engineering tutor Kabir needs to analyse a quadratic equation of the 
 form ax² + bx + c = 0, where a ≠ 0. Calculate the discriminant using 

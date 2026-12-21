@@ -1,3 +1,4 @@
+package Lecture2;
 /*
 Ques 7: Hotel Room Tariff With Season, Weekend & Breakfast Rules
 

@@ -1,3 +1,4 @@
+package Lecture2;
 /*
 Ques 9: Smart Thermostat Seasonal Energy Mode Selector
 
