@@ -1,16 +1,12 @@
-package Lecture2;
 /*
-At ApexCredit Bank, credit officers evaluate loan applicants using 
-three factors: credit score (0–900), annual income, and monthly debt-
-to-income ratio. Applicants with a credit score below 600 are Rejected. 
-Applicants scoring 750 or above with a debt ratio of 40% or less are 
-Approved (Prime 9.0%). Applicants scoring between 600 and 749 with a 
-debt ratio of 35% or less and annual income of at least Rs 4,00,000 
-are Approved (Standard 11.5%). All other applicants require Manual 
-Review. Apply these priority screening rules to an applicant with a 
-credit score of 780, annual income of Rs 9,00,000, and debt ratio of 
-32%, and print the full loan decision label.
-*/
+Q5. Three-Factor Loan Approval Risk Tier Screener
+At ApexCredit Bank, write a Java program to classify loan applications 
+using credit score, annual income, and debt-to-income ratio. Reject 
+scores below 600. Approve Prime (9.0%) for scores ≥750 and debt ≤40%. 
+Approve Standard (11.5%) for scores 600–749, debt ≤35%, and income 
+≥₹4,00,000. All other cases require Manual Review. Test with score 
+780, income ₹9,00,000, and debt ratio 32%.
+ */
 
 import java.util.*;
 
