@@ -1,16 +1,13 @@
-package Lecture2;
 /*
-Ques 8: Warehouse Four-Corner Overlap Rectangle Checker
-
-At MegaBay Storage, two rectangular zones are defined by their 
-bottom-left and top-right coordinates. Write a Java program to check 
-whether the two rectangles overlap. Calculate the overlapping width 
-and height using the minimum and maximum coordinates. If both width 
-and height are greater than zero, report that the zones overlap and 
-calculate the overlapping area in square meters; otherwise, report 
-no overlap. Test Zone 1 from (0,0) to (5,5) and Zone 2 from (3,3) to 
-(8,8).
-*/
+Q8. Warehouse Four-Corner Overlap Rectangle Checker
+At MegaBay Storage, write a Java program to check whether two axis-aligned
+ rectangular zones overlap. Each rectangle is defined by bottom-left 
+ and top-right coordinates. Calculate overlap width using min(x2,x4) 
+ - max(x1,x3) and overlap height using min(y2,y4) - max(y1,y3). 
+ Overlap exists only when both values are greater than zero. 
+ Calculate the overlapping area if they overlap. Test Zone 1: (0,0) 
+ to (5,5) and Zone 2: (3,3) to (8,8).
+ */
 
 import java.util.*;
 
