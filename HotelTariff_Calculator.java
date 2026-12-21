@@ -1,14 +1,11 @@
-package Lecture2;
 /*
-Ques 7: Hotel Room Tariff With Season, Weekend & Breakfast Rules
-
-At LakeView Resort, room types have different nightly base rates: Standard 
-(S) ₹2,500, Deluxe (D) ₹4,000, and Suite (U) ₹7,000. Write a Java program to 
-calculate the total hotel bill based on room type and number of nights. 
-Apply a 25% increase during peak season, add ₹500 per night for weekends, 
-and add ₹350 per night for breakfast. Calculate the nightly rate and total bill 
-for a 3-night Peak-season Weekend Deluxe room with breakfast. Print the amounts 
-to two decimal places.
+Q7. Hotel Room Tariff With Season, Weekend & Breakfast Rules
+At LakeView Resort, write a Java program to calculate hotel charges 
+using room rates: Standard (S) = ₹2,500, Deluxe (D) = ₹4,000, and 
+Suite (U) = ₹7,000 per night. Add 25% to the base rate during peak 
+season, ₹500 per weekend night, and ₹350 per night for breakfast. 
+Calculate the nightly rate and total bill for a 3-night Peak-season 
+Weekend Deluxe room with breakfast.
  */
 
 import java.util.*;
