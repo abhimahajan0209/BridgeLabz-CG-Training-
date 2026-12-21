@@ -1,13 +1,11 @@
-package Lecture1;
-/*At Summit Advisory, tax consultant Priya prepares quick annual tax estimates 
-for salaried clients. Under a four-band progressive tax schedule, income up to 
-Rs 3,00,000 is tax-free (0%), income between Rs 3,00,001 and Rs 7,00,000 is taxed
-at 5%, income between Rs 7,00,001 and Rs 12,00,000 is taxed at 10%, and every
-rupee above Rs 12,00,000 is taxed at 15%. A 4% health-and-education cess applies
-on top of the calculated base tax. Calculate the exact base tax, 4% cess, total 
-annual tax, and net take-home income for a client earning Rs 14,00,000.00. Print
-all four values in the specified format: Base Tax, Cess (4%), Total Tax, and Net 
-Take-Home.
+/*
+Q1. Annual Personal Income Tax Progressive Slab Calculator
+At Summit Advisory, write a Java program to calculate annual income 
+tax using four progressive slabs: up to ₹3,00,000 at 0%, ₹3,00,001–₹7,00,000 
+at 5%, ₹7,00,001–₹12,00,000 at 10%, and above ₹12,00,000 at 15%. Add 
+4% health-and-education cess on the base tax. Calculate base tax, 
+cess, total tax, and net take-home income for an annual income of 
+₹14,00,000.
  */
 
 import java.util.*;
