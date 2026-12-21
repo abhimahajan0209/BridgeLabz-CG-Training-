@@ -1,17 +1,12 @@
-package Lecture1;
 /*
-At Continental Haulage, dispatchers calculate freight charges based 
-on the destination zone ('N' = North Rs 12/kg, 'S' = South Rs 15/kg, 
-'E' = East Rs 18/kg, 'W' = West Rs 14/kg). The zone base charge is 
-calculated by multiplying the shipment weight by the applicable zone 
-rate. Shipments weighing over 50 kg incur a 10% heavy-load handling 
-fee on the base charge, while hazardous cargo adds a flat Rs 500.00 
-safety escort surcharge. If priority overnight service is selected, 
-multiply the combined charge by 1.25. Calculate the full freight 
-tariff for a 60 kg hazardous priority shipment heading to Zone 'E'. 
-Display the zone base charge, heavy fee (10%), hazard escort fee, 
-and final priority total. 
-*/
+Q2. Freight Cargo Multi-Zone Distance and Hazard Tariff
+At Continental Haulage, write a Java program to calculate freight 
+charges based on destination zone (N = ₹12/kg, S = ₹15/kg, E = ₹18/kg, W = ₹14/kg) 
+and shipment weight. Add a 10% heavy-load fee for weight above 50 kg,
+₹500 hazardous cargo surcharge, and apply a 1.25 multiplier for 
+priority overnight service. Calculate the tariff for a 60 kg hazardous 
+priority shipment heading to Zone E.
+ */
 
 import java.util.*;
 public class Cargo_Tariff_Calculator {
