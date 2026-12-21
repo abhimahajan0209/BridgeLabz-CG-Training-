@@ -1,13 +1,11 @@
-package Lecture2;
 /*
-Engineering tutor Kabir needs to analyse a quadratic equation of the 
-form ax² + bx + c = 0, where a ≠ 0. Calculate the discriminant using 
-D = b² − 4ac to determine the nature of the roots. If D is greater 
-than 0, display two distinct real roots; if D equals 0, display one 
-repeated real root; and if D is less than 0, display "Complex (No Real 
-Roots)". Print the discriminant, root nature, and real root values 
-(if available) to two decimal places. Test the equation with a = 1, 
-b = -5, and c = 6.
+Q6. Quadratic Equation Roots Nature and Value Finder
+At Meridian Engineering, write a Java program to analyse a quadratic 
+equation ax² + bx + c = 0, where a != 0. Calculate discriminant 
+D = b² - 4ac. If D > 0, display two distinct real roots; if D = 0, 
+display one repeated real root; if D < 0, display Complex (No Real 
+Roots). Print the discriminant, root nature, and real roots to two 
+decimal places. Test with a = 1, b = -5, c = 6.
  */
 
 import java.util.*;
