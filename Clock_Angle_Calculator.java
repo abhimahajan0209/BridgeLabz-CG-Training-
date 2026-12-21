@@ -1,12 +1,9 @@
-package Lecture1;
 /*
-At Heritage Clockmakers, calculate the smaller angle (0–180 degrees) 
-between the hour and minute hands of an analog clock for a given hour
-and minute. The hour hand angle is calculated as `(hour % 12) * 30 + 
-minute * 0.5`, and the minute hand angle as `minute * 6`. Find the 
-absolute difference between the two angles and subtract it from 360 
-if it exceeds 180. Display the smaller angle in degrees for the given
-time, 3:30.
+Q4. Clock Angle Between Hour and Minute Hands
+At Heritage Clockmakers, write a Java program to calculate the 
+smaller angle (0–180 degrees) between the hour and minute hands of a 
+clock. Use hour angle = (hour % 12) * 30 + minute * 0.5 and minute 
+angle = minute * 6. Calculate the smaller angle for 3:30.
  */
 
 
