@@ -1,11 +1,9 @@
-package Lecture3;
 /*
-Ques 10: Combined Access Rights Checker
-
-At ArchiveVault, numeric permission codes represent three access 
-rights: View = 1, Edit = 2, and Delete = 4. Write a Java program to 
-check each permission independently using bitwise AND (`&`) and display 
-Yes or No for each right. Test the program with permission code 5.
+Q10. Combined Access Rights Checker (View, Edit, Delete)
+At ArchiveVault, write a Java program to check three permission 
+rights using bitwise AND (&): View = 1, Edit = 2, and Delete = 4. 
+Test each permission independently and display Yes or No. Test with 
+permission code 5.
  */
 
 
