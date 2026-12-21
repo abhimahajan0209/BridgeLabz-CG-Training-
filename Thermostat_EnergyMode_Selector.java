@@ -1,15 +1,12 @@
-package Lecture2;
 /*
-Ques 9: Smart Thermostat Seasonal Energy Mode Selector
-
-At GreenTower Offices, write a Java program to select the air-conditioning 
-mode based on the season (`S` for Summer, `W` for Winter) and room temperature.
-
-In Summer: above 28°C = High Cool, 23–28°C = Eco Cool, below 23°C = Fan Only.
-In Winter: below 16°C = High Heat, 16–22°C = Eco Heat, above 22°C = Fan Only.
-
-Determine the active mode for Summer at 26°C and display the season, room temperature, and selected mode.
-*/
+Q9. Smart Thermostat Seasonal Energy Mode Selector
+At GreenTower Offices, write a Java program to select the thermostat 
+mode using season (S = Summer, W = Winter) and room temperature. In 
+Summer: above 28°C = High Cool, 23–28°C = Eco Cool, below 23°C = Fan 
+Only. In Winter: below 16°C = High Heat, 16–22°C = Eco Heat, above 
+22°C = Fan Only. Determine the active mode for Summer at 26°C and 
+display the season, temperature, and mode.
+ */
 
 import java.util.*;
 
