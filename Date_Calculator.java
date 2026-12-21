@@ -1,12 +1,9 @@
-package Lecture1;
 /*
-At Meridian Bank, clerk Vikram needs to calculate tomorrow's exact 
-calendar date from a given day, month, and year. The program must 
-correctly handle 31-day months, 30-day months, leap-year February 
-(29 days) and non-leap-year February (28 days). It must also handle 
-year rollover, where December 31 changes to January 1 of the next 
-year. Calculate the next calendar date starting from 28-02-2024 and 
-display the result in DD-MM-YYYY format.
+Q3. Calendar Next-Day Date Rollover Calculator
+At Meridian Bank, write a Java program to calculate the next calendar 
+date from a given day, month, and year. Handle 30-day and 31-day 
+months, leap-year February (28 or 29 days), and December 31 rollover 
+to January 1 of the next year. Test with the date 28-02-2024.
  */
 
 import java.util.*;
