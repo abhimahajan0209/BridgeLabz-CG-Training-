@@ -24,6 +24,6 @@ public class TrainArrival {
         int arrivalHour = remaining / 60;
         int arrivalMin = remaining % 60;
 
-        System.out.printf("Arrival Time: %02d:%02d (+%d day)%n", arrivalHour, arrivalMinute, days);
+        System.out.printf("Arrival Time: %02d:%02d (+%d day)%n", arrivalHour, arrivalMin, days);
     }
 }
