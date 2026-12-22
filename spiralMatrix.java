@@ -1,3 +1,11 @@
+/*
+**Q1. Clockwise Spiral Traversal of a 3×3 Grid**
+
+Write a Java program to traverse a 3×3 matrix in clockwise spiral order 
+using four boundaries (top, bottom, left, right), shrinking them 
+after each traversal. Print all elements exactly once.
+ */
+
 public class spiralMatrix {
     public static void main(String[] args){
         int[][] arr = {
