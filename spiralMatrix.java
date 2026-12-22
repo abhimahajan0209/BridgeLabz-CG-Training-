@@ -6,15 +6,22 @@ using four boundaries (top, bottom, left, right), shrinking them
 after each traversal. Print all elements exactly once.
  */
 
+import java.util.*;
+
 public class spiralMatrix {
     public static void main(String[] args){
-        int[][] arr = {
-            {1, 2, 3},
-            {4, 5, 6},
-            {7, 8, 9}
-        };
+        Scanner sc = new Scanner(System.in);
 
-        int top = 0, left = 0, right = 2, bottom = 2;
+        int n = sc.nextInt();
+        int[][] arr = new int[n][n];
+
+        for(int i = 0; i < n; i++){
+            for(int j = 0; j < n; j++){
+                arr[i][j] = sc.nextInt();
+            }
+        }
+
+        int top = 0, left = 0, right = n - 1, bottom = n - 1;
 
         while(top <= bottom && left <= right){
 
