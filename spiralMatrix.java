@@ -1,5 +1,5 @@
 /*
-**Q1. Clockwise Spiral Traversal of a 3×3 Grid**
+**Q16. Clockwise Spiral Traversal of a 3×3 Grid**
 
 Write a Java program to traverse a 3×3 matrix in clockwise spiral order 
 using four boundaries (top, bottom, left, right), shrinking them 
