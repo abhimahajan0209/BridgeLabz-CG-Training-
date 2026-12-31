@@ -1,5 +1,5 @@
 /*
-Question 10: Prime Factorization
+Q25: Prime Factorization
 Write a Java program to find all prime factors of a given positive 
 number in ascending order, including repeated factors.
  */
