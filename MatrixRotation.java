@@ -1,5 +1,5 @@
 /*
-**Q2. 90-Degree Clockwise Matrix Rotation**
+**Q17. 90-Degree Clockwise Matrix Rotation**
 
 Write a Java program to rotate a 3×3 matrix 90 degrees clockwise in 
 place using transpose (swap rows and columns) followed by reversing 
