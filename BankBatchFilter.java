@@ -1,5 +1,5 @@
 /*
-### **Question 11: Bank Deposit Batch Filter**
+Q26: Bank Deposit Batch Filter**
 
 Write a Java program to process a deposit list `[500, 0, 1200, 99999, 
 300]`. Skip canceled slips (`0`) using `continue` and immediately 
