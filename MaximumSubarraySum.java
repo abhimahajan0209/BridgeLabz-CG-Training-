@@ -1,5 +1,5 @@
 /*
-Q5. Daily Profit Best Unbroken Streak Total: Shop owner Harish 
+Q20. Daily Profit Best Unbroken Streak Total: Shop owner Harish 
 records daily net profit/loss across 8 days: [-2, 1, -3, 4, -1, 2, 1, -5]. 
 Find the highest combined total earned across any single unbroken 
 run of consecutive days using Kadane's Algorithm. Choose max(current 
