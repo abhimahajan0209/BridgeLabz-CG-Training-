@@ -1,5 +1,5 @@
 /*
-**Question 9: Hollow Symmetrical Diamond Star Pattern**
+Q24: Hollow Symmetrical Diamond Star Pattern**
 Write a Java program to print a hollow diamond pattern using `*`. 
 The pattern should have `n` rows in the upper half and `n-1` rows in 
 the lower half. Print stars only at the boundaries and spaces inside.
