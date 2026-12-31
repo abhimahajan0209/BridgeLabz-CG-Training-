@@ -1,6 +1,5 @@
 /*
-
-Q7. Stock Price Single Buy-Then-Sell Best Profit: Given daily stock 
+Q22. Stock Price Single Buy-Then-Sell Best Profit: Given daily stock 
 prices [70, 15, 50, 30, 65, 40], find the maximum profit by buying 
 on one day and selling on a strictly later day. Track the minimum 
 buying price and update the maximum profit. If no profit is possible, 
