@@ -1,5 +1,5 @@
 /*
-Q4. Pascal's Triangle (5 Rows)
+Q19. Pascal's Triangle (5 Rows)
 Generate the first 5 rows of Pascal's Triangle. Each row starts and 
 ends with 1, while every inner element is the sum of the two elements
 directly above it.
