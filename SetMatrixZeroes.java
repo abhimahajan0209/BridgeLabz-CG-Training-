@@ -1,5 +1,5 @@
 /*
-Q6. Grid Row-Zero Cleaner (Without Chain Reaction): Given a 3x3 grid 
+Q21. Grid Row-Zero Cleaner (Without Chain Reaction): Given a 3x3 grid 
 [[1,1,1],[1,0,1],[1,1,1]], set every row and column containing an 
 original 0 to 0 without cascading. First record zero rows and columns
 separately, then apply zeroing in a second pass and print the 
