@@ -1,5 +1,5 @@
 /*
-Q8. Number Line Longest Consecutive Run Spotter: Given an unsorted 
+Q23. Number Line Longest Consecutive Run Spotter: Given an unsorted 
 array [100, 4, 200, 1, 3, 2], find the length of the longest 
 consecutive sequence of whole numbers. Ignore duplicates and count 
 consecutive numbers differing by 1.
